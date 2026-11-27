@@ -2,6 +2,8 @@
 
 Interactive multi-page React + Tailwind CSS portal for **Virtus HR Solutions** featuring a 5-layer isometric 3D stack, themed conic rim-glow buttons, and a canvas ribbon cursor.
 
+**Live Demo:** https://virtus-hr-portal-repo.vercel.app
+
 ## Quick Start
 
 ```bash
